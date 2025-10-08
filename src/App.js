@@ -1,25 +1,26 @@
-import logo from './logo.svg';
-import './App.css';
+import { Routes, Route } from "react-router-dom";
+import { useState } from "react";
+import Pocetna from "./comps_Pocetna/Pocetna";
+import Login from "./Login";
+import Registracija from "./components/Registracija";
 
-function App() {
+const App = () => {
+  const [user, setUser] = useState(null);
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Routes>
+      <Route
+        path="/"
+        element={<Pocetna user={user} onLogout={() => setUser(null)} />}
+      />
+      <Route path="/login" element={<Login onLogin={setUser} />} />
+      <Route path="/registracija" element={<Registracija />} />
+      <Route
+        path="*"
+        element={<Pocetna user={user} onLogout={() => setUser(null)} />}
+      />
+    </Routes>
   );
-}
+};
 
 export default App;

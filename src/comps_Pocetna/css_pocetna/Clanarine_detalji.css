@@ -1,0 +1,57 @@
+.sekcija {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  gap: 30px;
+  background-color: transparent;
+  padding: 60px 20px;
+  flex-wrap: wrap;
+}
+
+.kartica {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 30px;
+  border-radius: 10px;
+  width: 280px;
+  min-height: 500px; /* Osigurava jednake visine */
+  color: #fff;
+  background-color: #222;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.kartica h3 {
+  color: #00aaff;
+  margin-bottom: 10px;
+}
+
+.kartica p {
+  margin: 4px 0;
+  line-height: 1.3;
+  font-size: 16px;
+}
+
+.sekcija-cijena {
+  margin-top: auto; /* Gura ovu sekciju prema dnu kartice */
+  margin-top: 30px;
+}
+
+.btn-odaberi {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-odaberi:hover {
+  background-color: #0056b3;
+}
+
+.sekcija-btn {
+  margin-top: 15px;
+}

@@ -1,0 +1,71 @@
+.plan-prehrane-container {
+  width: 600px;
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  color: black;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+  margin: 60px auto 0;
+}
+
+.plan-prehrane-container h2 {
+  text-align: center;
+  color: black;
+  margin-bottom: 20px;
+}
+
+.plan-prehrane-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.plan-prehrane-input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.plan-prehrane-button {
+  padding: 10px;
+  background-color: #007bff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.plan-prehrane-button:hover {
+  background-color: #0077cc;
+}
+
+.plan-prehrane-table-container {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.plan-prehrane-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.plan-prehrane-table th,
+.plan-prehrane-table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+.btn-otvori {
+  padding: 6px 10px;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}

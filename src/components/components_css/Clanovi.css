@@ -1,0 +1,120 @@
+.tablica-clanova {
+  width: 1500px;
+  border-collapse: collapse;
+  background-color: white;
+  color: black;
+  text-align: center;
+  font-size: 16px;
+}
+
+.tablica-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tablica-clanova th,
+.tablica-clanova td {
+  border: 1px solid #333;
+  padding: 8px;
+}
+
+.tablica-clanova th {
+  background-color: #f0f0f0;
+  font-weight: bold;
+}
+
+.clanovi-container {
+  width: 600px;
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  color: black;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+}
+
+.clanovi-container h2 {
+  text-align: center;
+  color: black;
+  margin-bottom: 20px;
+}
+
+.clanovi-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.clanovi-container input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.clanovi-container button.btn-submit,
+.clanovi-container button.btn-pdf {
+  padding: 10px;
+  background-color: #007bff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.clanovi-container button.btn-submit:hover,
+.clanovi-container button.btn-pdf:hover {
+  background-color: #0077cc;
+}
+
+.btn-obrisi {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  color: white;
+  background-color: #dc3545;
+}
+
+.div-forma {
+  color: black;
+  text-align: left;
+}
+
+.clanarina-odabir {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: #f9f9f9;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.toast-poruka {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 16px 32px;
+  border-radius: 8px;
+  font-size: 16px;
+  text-align: center;
+  z-index: 1100;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.toast-success {
+  background-color: #256e36;
+  color: white;
+}
+
+.toast-error {
+  background-color: #8d131f;
+  color: white;
+}

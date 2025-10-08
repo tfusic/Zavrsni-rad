@@ -1,0 +1,233 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #0d0d0d;
+  color: white;
+}
+
+.pocetna {
+  text-align: center;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1a1a1a;
+  padding: 20px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar .logo {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #00aaff;
+}
+
+.navbar nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.login-btn {
+  background: #00aaff;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.sredina {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  height: 70vh;
+  padding: 0 80px;
+  background-image: url("/public/pocetna_slika2.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.sredina::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 1;
+}
+
+.sredina-text {
+  position: relative;
+  z-index: 2;
+  color: white;
+  text-align: left;
+}
+
+.sredina-text h1 {
+  font-size: 4rem;
+  font-style: italic;
+  font-weight: bold;
+  color: white;
+  text-shadow: 2px 2px 4px #000;
+}
+
+.sredina-text p {
+  font-size: 1.2rem;
+  color: #ccc;
+}
+
+.saznaj_vise-btn {
+  margin-top: 20px;
+  padding: 12px 30px;
+  font-size: 16px;
+  background-color: #00aaff;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.sredina-image img {
+  max-width: 400px;
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 170, 255, 0.3);
+}
+
+.programs {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 60px 20px;
+  background-color: #111;
+  flex-wrap: wrap;
+}
+
+.program-card {
+  background-color: #222;
+  padding: 30px;
+  border-radius: 10px;
+  width: 280px;
+  color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.program-card h3 {
+  color: #00aaff;
+  margin-bottom: 10px;
+}
+
+.nav-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 8px 16px;
+  transition: color 0.3s ease;
+}
+
+.nav-btn:hover {
+  color: #00aaff;
+  outline: none;
+}
+
+.nav-btn:focus {
+  outline: none;
+}
+
+.nav-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #333;
+  color: white;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  z-index: 10;
+  min-width: 180px;
+  padding: 5px 0;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.dropdown-menu button {
+  display: block;
+  width: 100%;
+  background: none;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  text-align: left;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  border-bottom: 1px solid #555;
+  transition: background-color 0.3s ease;
+}
+
+.dropdown-menu button:last-child {
+  border-bottom: none;
+}
+
+.dropdown-menu button:hover {
+  color: #00aaff;
+}
+
+.user-dropdown {
+  position: relative;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.user-dropdown-menu {
+  min-width: 60px;
+}
+
+.btn-user-dropdown {
+  display: block;
+  width: 100%;
+  background: none;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  text-align: left;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  border-bottom: 1px solid #555;
+  transition: background-color 0.3s ease;
+}
+
+.btn-user-dropdown:last-child {
+  border-bottom: none;
+}
+
+.btn-user-dropdown:hover {
+  color: #00aaff;
+}
